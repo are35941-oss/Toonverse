@@ -1,0 +1,6 @@
+{
+  "name": "ToonVerse Hindi",
+  "description": "Stream and download Indian classics, anime, and animated movies in Official Hindi Dub and AI Hindi Dub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
